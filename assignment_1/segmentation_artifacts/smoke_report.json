@@ -1,0 +1,40 @@
+{
+  "kind": "smoke_only_not_assignment_results",
+  "checks": {
+    "head_only": {
+      "train_images": 16,
+      "validation_images": 8,
+      "train_seconds": 0.16142560000298545,
+      "validation_seconds": 0.06487919999926817,
+      "smoke_loss": 0.875399112701416,
+      "smoke_val_miou": 0.5490582561478964,
+      "optimizer_lrs": [
+        0.001
+      ]
+    },
+    "unfrozen": {
+      "train_images": 16,
+      "validation_images": 8,
+      "train_seconds": 0.2635631999983161,
+      "validation_seconds": 0.0732462999985728,
+      "smoke_loss": 0.4248364120721817,
+      "smoke_val_miou": 0.5267870383004946,
+      "optimizer_lrs": [
+        0.001,
+        0.0001
+      ]
+    }
+  },
+  "download_bytes": {
+    "images.tar.gz": 791918971,
+    "annotations.tar.gz": 19173078,
+    "deeplabv3_mobilenet_v3_large-fc3c493d.pth": 44356159
+  },
+  "warmup_seconds": 1.1163159999996424,
+  "peak_allocated_GiB": 0.8231592178344727,
+  "projected_local_training_validation_minutes": 5.408262626700162,
+  "wall_seconds_including_downloads": 7.102810399999726,
+  "gpu": "NVIDIA GeForce GTX 1660 Ti",
+  "torch": "2.5.1+cu121",
+  "test_accessed": false
+}

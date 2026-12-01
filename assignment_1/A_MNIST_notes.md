@@ -1,7 +1,7 @@
 # A_MNIST - quick notes
 
-- CNN: 3 conv + 2 linear layers, 98,442 parameters. Compare dropout 0/0.3 over seeds 42-44 (four epochs each); select by validation mean, then train 12 epochs from scratch and test once.
-- Local `.venv`: CUDA PyTorch 2.5.1, torchvision 0.20.1, plotting/scikit-learn and JupyterLab installed; dependency checks pass. Windows loaders use zero workers.
-- Smoke test passed on GTX 1660 Ti: 1,024 training images and 256 validation images per variant; weights, finite metrics, prediction and confusion counts checked. Cold/warm epochs: 3.26/0.52 seconds. No official test examples evaluated.
-- Full training, ablation results, plots, 99% accuracy and T4 runtime remain unverified. Rough local runtime estimate: 15-30 minutes, not measured. Measured answers populate on execution; no PDF yet.
-- Run from project root: `.\.venv\Scripts\python.exe -m jupyterlab assignment_1\A_MNIST_student.ipynb`. Select **Python (MNIST .venv)**, Run All Cells, inspect, save and export PDF. AI assistance is disclosed.
+- Final model: 3 conv + 2 linear layers, 98,442 parameters; dropout 0.3, Adam 0.001, 12 epochs, seed 42. Selected dropout using validation only, before the final test.
+- Saved run: **99.33% test accuracy**, **67/10,000 errors**, **13.26 minutes** elapsed; all 10 code cells executed, no recorded errors. Metadata specifies Colab T4. Targets met for this run.
+- Ablation (three seeds, four epochs): dropout 0.3 gave 98.827% +/- 0.031 points versus 98.740% +/- 0.223 without. Gain 0.087 points < pooled seed std 0.159; no clear consistent advantage.
+- Reviewed curves, confusion matrix and 12 errors; replaced outdated unexecuted claims with measured answers. All executed code and outputs preserved exactly; no retraining or additional test evaluation.
+- Local venv/smoke-test setup remains available. AI use is disclosed. PDF export is still needed for submission.
