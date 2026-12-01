@@ -1,0 +1,44 @@
+{
+  "scope": "24 real recordings: 16 actor-1 training, 8 actor-17 validation; no test audio or final metrics",
+  "torch": "2.5.1+cu121",
+  "torchaudio": "2.5.1+cu121",
+  "gpu": "NVIDIA GeForce GTX 1660 Ti",
+  "model_revision": "0b5b8e868dd84f03fd87d01f9c4ff0f080fecfe8",
+  "cnn_parameters": 98424,
+  "logmel_shape": [
+    2,
+    1,
+    64,
+    251
+  ],
+  "frozen_shape_per_pool": [
+    24,
+    13,
+    768
+  ],
+  "preprocessing_seconds_24": 3.6359611000007135,
+  "cnn_train_batch16_seconds_warm": 0.011363300000084564,
+  "cnn_validation_batch8_seconds": 0.009296899999753805,
+  "cnn_peak_gib": 0.10779666900634766,
+  "frozen_24_seconds_including_cache_io": null,
+  "representation_cache_hit": true,
+  "cache_read_seconds": 0.02693600000202423,
+  "frozen_peak_gib": null,
+  "tiny_probes_seconds": 1.2860037999998895,
+  "projected_cnn_30_epochs_minutes": 0.480352499998844,
+  "projected_frozen_1440_minutes": null,
+  "timing_limit": "Projections only; exclude downloads, full-data preprocessing, full-size probes, plotting and contention.",
+  "checks": [
+    "speaker separation/counts",
+    "finite real audio and logmel",
+    "finite CNN gradients",
+    "augmentation train only",
+    "deterministic eval",
+    "checkpoint round trip",
+    "13 hidden states and population std",
+    "representation cache hit/invalidation",
+    "13-layer tiny probes for both pools",
+    "train-only scalers",
+    "probe checkpoint round trip"
+  ]
+}
